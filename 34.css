@@ -1,0 +1,45 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color: rgb(255, 255, 95);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.responsive-image{
+
+    width: 75%;
+    max-width: 600px;
+
+
+}
+.image-desk{
+
+    display: block;
+    width: 25%;
+    height: 60%;
+}
+
+.img-switch{
+
+    border: 2px solid black;
+    display: none;
+}
+@media (max-width: 900px){
+
+    .image-desk{
+
+        display: none;
+
+    }
+    .img-switch{
+
+        display: block;
+    }
+}
+
+
+

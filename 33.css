@@ -1,0 +1,46 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Times New Roman', Times, serif;
+}
+form{
+    margin-top: 200px;
+    margin-bottom: 200px;
+    margin-left: 30%;
+    margin-left: 30%;
+    background-color: #f1e7ba;
+    border: 2px solid #f1e7ba;
+    padding: 30px 30px 30px 30px ;
+    height: 35%;
+    width: 35%;
+    border-radius: 20px;
+}
+label{
+    color: white;
+}
+input{
+    width: 100%;
+    padding: 10px 10px 10px 10px;
+    border-radius: 10px;
+    border: none;
+}
+
+.login{
+    background-color: #e84420;
+    color: white;
+    padding: 10px 20px;
+    border: #e84420;
+    width: 25%;
+    border-radius: 25px;
+    font-size: 15px;
+    cursor: pointer;
+    display: block;
+    margin: auto;
+    
+
+
+
+}
+
+
+
